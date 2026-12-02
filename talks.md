@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Talks
-permalink: /conferences/
+permalink: /Talks/
 ---
 ### 2027
 - **2027 ADRES Job Market Conference**,  Laboratoire d'Economie de Rouen Normandie
